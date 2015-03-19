@@ -1,1 +1,1 @@
-Welcome to the daigaku wiki!
+#Daigaku - 大学
