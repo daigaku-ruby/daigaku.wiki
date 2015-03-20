@@ -9,7 +9,7 @@
 * [Path setup](#path-setup)
 * [Help] (#help)
 
-## About daigaku  
+## About  
 ```
 $ daigaku about       # About Daigaku
 ```
