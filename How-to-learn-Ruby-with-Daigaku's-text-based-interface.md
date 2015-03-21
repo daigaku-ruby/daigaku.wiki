@@ -1,1 +1,0 @@
-# The Daigaku Screen
