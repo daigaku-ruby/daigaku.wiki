@@ -1,0 +1,1 @@
+You can create your own Daigaku courses and make them available to the community.
