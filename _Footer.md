@@ -1,1 +1,0 @@
-![Daigaku 大学 - Learning Ruby with a text-based interface](http://res.cloudinary.com/daigaku-ruby/image/upload/c_scale,w_120/v1426941686/daigaku_xfegk5.png)
