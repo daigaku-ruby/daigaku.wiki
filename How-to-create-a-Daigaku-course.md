@@ -1,8 +1,10 @@
-You can create your own Daigaku courses and make them available to the community.
+You can create your own Daigaku courses and make them available to the community.  
+Visit the ["Get started with Ruby" course](https://github.com/daigaku-ruby/Get_started_with_Ruby) to see a full course example.
 
 * [Course Structure](#course-structure)
 * [The task.md File](#the-taskmd-file)
 * [Writing Solution Specs](#writing-solution-specs)
+* [Provide your course on Github](#provide-your-course-on-github)
 
 ## Course Structure
 
@@ -20,6 +22,8 @@ A course has the following folder structure:
     │   └── ...
     ├── ...
 ```
+
+* Underscores in the folder names are substituted with spaces when displaying the course/chapter/unit in the Daigaku screen (e.g. `1_Chapter_Name` becomes `1 Chapter Name`). Dashed (`-`) are kept. Chapters and Units are sorted by name in the menus in the Daigaku screen.
 
 Each Unit directory should have a `task.md` file and a `solution_spec.rb` file.
 
@@ -88,3 +92,13 @@ The user's solution code can be included in your Rspec code by using the `[['sol
     end
   end
   ```
+
+## Provide your course on Github
+
+If you want to enable users to directly download courses from your Github repo by using
+```
+$ daigaku courses download -g your-github-account/repo-name
+```
+you don't need a base directory with the course name in your repository. Just make sure your repository's name is the name of the course.
+
+The ["Get started with Ruby" course] privodes a full example of a course as Github repository.
