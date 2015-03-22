@@ -5,7 +5,7 @@ You can start the Diagaku screen with:
 $ daigaku learn
 ```
 
-# Navigation and short keys
+## Navigation and short keys
 
 | Key             | Action                      |
 | :-------------- | :-------------------------- |
