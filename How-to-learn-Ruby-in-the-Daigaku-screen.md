@@ -14,7 +14,7 @@ $ daigaku learn
 | `BACKSPACE`     | Go back                     |
 | `ESC`           | Close the Daigaku screen    |
 
- If you are in the unit's view with the task description you can use following keys:
+ If you are in the task view with the task description you can use the following keys:
 
 | Key                        | Action                                 |
 | :------------------------- | :------------------------------------- |
