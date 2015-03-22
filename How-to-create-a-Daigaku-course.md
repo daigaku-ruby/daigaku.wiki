@@ -1,7 +1,7 @@
 You can create your own Daigaku courses and make them available to the community.
 
 * [Course Structure](#course-structure)
-* [The task.md File](#the-task.md-file)
+* [The task.md File](#the-taskmd-file)
 * [Writing Solution Specs](#writing-solution-specs)
 
 ## Course Structure
