@@ -34,6 +34,11 @@ $ daigaku courses [COMMAND]                 #  Handle daigaku courses
   $ daigaku courses help [COMMAND]            # Describe subcommands or one specific subcommand
 ```
 
+Example for downloading a course from Github: 
+```
+$ daigaku courses download -g daigaku-ruby/Get_started_with_Ruby
+```
+
 ## Scaffold empty solution files
 ```
 $ daigaku scaffold             # Scaffold solution files for your courses
