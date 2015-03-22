@@ -41,13 +41,13 @@ The task.md file comprises the task description which is shown in the Daigaku sc
 
 You can use a simple subset of markdown to format your text in the terminal:
 
-| Markdown syntax | Formatting in terminal                     |
-| --------------- | ------------------------------------------ |
-| # Heading       | Colored as heading 1 (magenta)             |
-| ## Heading      | Colored and underlined as heading 2 (blue) |
-| *some text*     | Colored as emphasized (blue)               |
-| `code example`  | Colored as code (red)                      |
-| ---             | vertical line                              |
+| Markdown syntax  | Formatting in terminal                     |
+| ---------------- | ------------------------------------------ |
+| # Heading        | Colored as heading 1 (magenta)             |
+| ## Heading       | Colored and underlined as heading 2 (blue) |
+| \*some text\*    | Colored as emphasized (blue)               |
+| \`code example\` | Colored as code (red)                      |
+| ---              | vertical line                              |
 
 ## Writing Solution Specs
 
