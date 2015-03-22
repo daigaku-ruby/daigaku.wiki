@@ -23,7 +23,7 @@ A course has the following folder structure:
     ├── ...
 ```
 
-* Underscores in the folder names are substituted with spaces when displaying the course/chapter/unit in the Daigaku screen (e.g. `1_Chapter_Name` becomes `1 Chapter Name`). Dashed (`-`) are kept. Chapters and Units are sorted by name in the menus in the Daigaku screen.
+* Underscores in the folder names are substituted with spaces when displaying the course/chapter/unit in the Daigaku screen (e.g. `1_Chapter_Name` becomes `1 Chapter Name`). Dashes (`-`) are kept. Chapters and Units are sorted by name in the menus in the Daigaku screen.
 
 Each Unit directory should have a `task.md` file and a `solution_spec.rb` file.
 
