@@ -37,7 +37,7 @@ Thus, a Unit directory looks like:
 
 ## The task.md File
 
-The task.md file comprises the task description.
+The task.md file comprises the task description which is shown in the Daigaku screen.
 
 You can use a simple subset of markdown to format your text in the terminal:
 
