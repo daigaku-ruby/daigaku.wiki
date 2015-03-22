@@ -16,10 +16,11 @@ $ daigaku learn
 
  If you are in the task view with the task description you can use the following keys:
 
-| Key                        | Action                                  |
-| :------------------------- | :-------------------------------------- |
-| `UP` and `DOWN`            | Scroll through task text                |
-| `PAGE UP` and `PAGE DOWN`  | Scroll to previous or next page         |
-| `LEFT` and `RIGHT`         | Go to start or end of text              |
-| `v`                        | Validate your solution code             |
-| `c`                        | Clear screen to hide validation results |
+| Key                        | Action                                        |
+| :------------------------- | :-------------------------------------------- |
+| `UP` and `DOWN`            | Scroll through task text                      |
+| `PAGE UP` and `PAGE DOWN`  | Scroll to previous or next page               |
+| `LEFT` and `RIGHT`         | Go to start or end of text                    |
+| `v`                        | Validate your solution code                   |
+| `c`                        | Clear screen to hide validation results       |
+| `o`                        | Open your solution file in the default editor |
