@@ -27,12 +27,12 @@ $ daigaku learn
 
 ## Screenshots
 
-**Courses, Chapters, Units menu:**
+### Courses, Chapters, Units menu
 ![Daigaku courses menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040902/daigaku-courses-menu-200_vgoghd.png)
 
 ![Daigaku chapters menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040904/daigaku-chapters-menu-200_ome6j0.png)
 
 ![Daigaku units menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427041020/daigaku-units-menu-200_cfpvv6.png)
 
-**Daigaku task view:**
+### Daigaku task view
 ![Daigaku task view](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040250/daigaku-task-view_zbvsia.png)
