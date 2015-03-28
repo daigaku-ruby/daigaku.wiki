@@ -5,7 +5,7 @@ You can start the Diagaku screen with:
 $ daigaku learn
 ```
 
-## Navigation and short keys
+## Navigation and shortcut keys
 
 | Key             | Action                      |
 | :-------------- | :-------------------------- |
@@ -26,6 +26,8 @@ $ daigaku learn
 | `o`                        | Open your solution file in the default editor |
 
 ## Screenshots
+
+![Daigaku splash screen](http://res.cloudinary.com/daigaku-ruby/image/upload/c_scale,h_350/v1427555808/daigaku-splash_bw06u3.png)
 
 ### Courses, Chapters, Units menu
 ![Daigaku courses menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040902/daigaku-courses-menu-200_vgoghd.png)
