@@ -101,4 +101,4 @@ $ daigaku courses download -g your-github-account/repo-name
 ```
 you don't need a base directory with the course name in your repository. Just make sure your repository's name is the name of the course.
 
-The ["Get started with Ruby" course](https://github.com/daigaku-ruby/Get_started_with_Ruby) provides a full example of a course as Github repository.
+Daigaku's default course ["Get started with Ruby"](https://github.com/daigaku-ruby/Get_started_with_Ruby) provides a full example of a course as Github repository.
