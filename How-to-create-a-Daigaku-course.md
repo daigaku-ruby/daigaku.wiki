@@ -45,13 +45,43 @@ The task.md file comprises the task description which is shown in the Daigaku sc
 
 You can use a simple subset of markdown to format your text in the terminal:
 
-| Markdown syntax  | Formatting in terminal                     |
-| ---------------- | ------------------------------------------ |
-| # Heading        | Colored as heading 1 (magenta)             |
-| ## Heading       | Colored and underlined as heading 2 (blue) |
-| \*some text\*    | Colored as emphasized (blue)               |
-| \`code example\` | Colored as code (red)                      |
-| ---              | vertical line                              |
+| Markdown syntax        | Formatting in terminal                     |
+| ---------------------- | ------------------------------------------ |
+| # Heading              | Colored as heading 1 (magenta)             |
+| ## Heading             | Colored and underlined as heading 2 (blue) |
+| \*some text\*          | Colored as emphasized (blue)               |
+| \`code example\`       | Colored as code (red)                      |
+| ---                    | vertical line                              |
+| (ruby-doc core: ...)   | Link to Ruby core documentation            |
+| (ruby-doc stdlib: ...) | Link to Ruby stdlib documentation          |
+
+**How to use the ruby-doc link tag:**
+
+Core doc:
+```
+(ruby-doc core: Array)
+=> http://ruby-doc.org/core-<your ruby version>/Array.html
+
+(ruby-doc core: Array::new)
+=> http://ruby-doc.org/core-<your ruby version>/Array.html#method-c-new
+
+(ruby-doc core: Array#<<)
+=> http://ruby-doc.org/core-<your ruby version>/Array.html#method-i-3C-3C
+```
+
+Std-lib doc:
+```
+(ruby-doc stdlib: CSV)
+=> http://ruby-doc.org/stdlib-<your ruby version>/libdoc/csv/rdoc/CSV.html
+
+(ruby-doc stdlib: CSV::Row::new)
+=> http://ruby-doc.org/stdlib-<your ruby version>/libdoc/csv/rdoc/CSV/Row.html#method-c-new
+
+(ruby-doc stdlib: CSV::Row#delete)
+=> http://ruby-doc.org/stdlib-<your ruby version>/libdoc/csv/rdoc/CSV/Row.html#method-i-delete
+```
+
+`#` is used to point to instance methods, `::` is used to point to class methods. Classes within Modules can be written as `ModuleName::ClassName`.
 
 ## Writing Solution Specs
 
