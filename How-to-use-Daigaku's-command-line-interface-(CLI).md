@@ -1,70 +1,91 @@
 # Commands
 
-* [About](#about)
-* [First steps and guided intial setup](#first-steps-and-guided-intial-setup)
-* [Start the text-based interface](#start-the-text-based-interface)
-* [Courses](#courses)
-* [Scaffold empty solution files](#scaffold-empty-solution-files)
-* [Solutions](#solutions)
-* [Path setup](#path-setup)
-* [Help] (#help)
-
-## About  
+Setup daigaku the first time and learn some important commands:
 ```
-$ daigaku about       # About Daigaku
+$ daigaku welcome
 ```
 
-## First steps and guided intial setup
+Start the text-based interface:
 ```
-$ daigaku welcome              # Setup daigaku the first time and learn some important commands.
-```
-
-## Start the text-based interface
-```
-$ daigaku learn                # Go to daigaku to learn Ruby!
+$ daigaku learn
 ```
 
-## Courses  
+About Daigaku:
 ```
-$ daigaku courses [COMMAND]                 #  Handle daigaku courses
-  $ daigaku courses download [URL] [OPTIONS]  # Download a new daigaku course from [URL]
-    Options: 
-    -g, [--github=GITHUB]                     # Download Github repository
-  $ daigaku courses list                      # List your available daigaku courses
-  $ daigaku courses help [COMMAND]            # Describe subcommands or one specific subcommand
+$ daigaku about
 ```
 
-Example for downloading a course from Github: 
+## Courses
+
+Download daigaku's default course (Get_started_with_Ruby):
 ```
-$ daigaku courses download -g daigaku-ruby/Get_started_with_Ruby
+$ daigaku courses download
 ```
 
-## Scaffold empty solution files
+Download a daigaku course from Github:
 ```
-$ daigaku scaffold             # Scaffold solution files for your courses
+$ daigaku courses download --github user/repo-name
+$ daigaku courses download -g user/repo-name
+```
+
+Download a daigaku course from a url:
+```
+$ daigaku courses download [URL]
+```
+
+List your available courses:
+```
+$ daigaku courses list
+```
+
+Update your courses:
+```
+$ daigaku courses update [COURSE_NAME]
+$ daigaku courses update --all
+```
+
+Delete courses:
+```
+$ daigaku courses delete [COURSE_NAME]
+$ daigaku courses delete --all
 ```
 
 ## Solutions
+
+Scaffold solution files for your courses:
 ```
-$ daigaku solutions [COMMAND]  # Handle your solutions
-  $ daigaku solutions help [COMMAND] # Describe subcommands or one specific subcommand
-  $ daigaku solutions solutions open [COURSE NAME]  # Open the solutions folder of a course in a GUI window
+$ daigaku scaffold
+```
+
+Open the solutions folder of a course in a GUI window:
+```
+$ daigaku solutions open [COURSE NAME]
 ```
 
 ## Path setup
+
+Initially setup daigaku paths:
 ```
-$ daigaku setup [COMMAND]      # Change daigaku setup
-  $ daigaku setup help [COMMAND]  # Describe subcommands or one specific subcommand
-  $ daigaku setup init            # Initially setup daigaku paths
-  $ daigaku setup list            # List the current daigaku setup
-  $ daigaku setup set [OPTIONS]   # Update the settings of your daigaku environment
-    Options:
-    -c, [--courses-path=COURSES_PATH]      # Set courses_path directory
-    -s, [--solutions-path=SOLUTIONS_PATH]  # Set solutions_path directory
-    -p, [--paths=PATHS]                    # Set all daigaku paths to a certain path
+$ daigaku setup init
+```
+
+List the current daigaku setup:
+```
+$ daigaku setup list
+```
+
+Update the settings of your daigaku environment:
+```
+$ daigaku setup set [OPTIONS]
+  Options:
+  -c, [--courses-path=COURSES_PATH]
+  -s, [--solutions-path=SOLUTIONS_PATH]
+  -p, [--paths=PATHS] # Sets courses path & solutions path
 ```
 
 ## Help
+
+Describe available commands or one specific command:
 ```
-$ daigaku help [COMMAND]       # Describe available commands or one specific command
+$ daigaku help [COMMAND]
 ```
