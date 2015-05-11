@@ -1,9 +1,11 @@
-The **Daigaku screen** is a text based interface which shows your installed courses and allows you to navigate through their chapters and units.
+The **Daigaku screen** is a text based interface which shows your installed courses and allows you to navigate through their chapters and units. 
 
 You can start the Diagaku screen with:
 ```
 $ daigaku learn
 ```
+
+Courses, chapters, and units are displayed as menu points which you can enter. If you enter a unit you will get to the task view. Here you can read some explanations and the actual programming task. By using shortcut keys you can open a Ruby file to put your solution code in and afterwards verify it. Daigaku will then tell you when it passed all requirements or what's wrong with your code.
 
 ## Navigation and shortcut keys
 
