@@ -17,7 +17,7 @@ $ daigaku about
 
 ## Courses
 
-Download daigaku's default course (Get_started_with_Ruby):
+Download daigaku's default course ([Get_started_with_Ruby](https://github.com/daigaku-ruby/Get_started_with_Ruby)):
 ```
 $ daigaku courses download
 ```
