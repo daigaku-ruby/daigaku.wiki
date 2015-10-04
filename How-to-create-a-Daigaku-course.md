@@ -83,6 +83,8 @@ Std-lib doc:
 
 `#` is used to point to instance methods, `::` is used to point to class methods. Classes within Modules can be written as `ModuleName::ClassName`.
 
+**Escaping markdown:**
+
 If you want to display `*` or `#` in the text of a task, you can escape them with a backslash, e.g. `\*` and `\#`.
 
 ## Writing Solution Specs
