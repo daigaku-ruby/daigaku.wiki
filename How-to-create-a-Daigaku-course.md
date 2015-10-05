@@ -101,12 +101,12 @@ The user's solution code can be included in your Rspec code by using the `[['sol
 * ***Task:* Print out "Hello World" to the standard output!**
 
 * The user's solution code:
-  ```
+  ```ruby
   puts 'Hello World'
   ```
 
 * RSpec specs (`solution_spec.rb`):
-  ```
+  ```ruby
   require 'rspec'
 
   describe 'Your code' do
@@ -117,7 +117,7 @@ The user's solution code can be included in your Rspec code by using the `[['sol
   ```
 
 * Final spec that is run on validation:
-  ```
+  ```ruby
   require 'rspec'
 
   describe 'Your code' do
@@ -126,6 +126,46 @@ The user's solution code can be included in your Rspec code by using the `[['sol
     end
   end
   ```
+
+It might appear that you want to test certain code snippets that are hard to test with RSpec. 
+This is what [code_breaker](https://github.com/daigaku-ruby/code_breaker) was built for (available in daigaku v0.2.0+). You can use code_breaker with a custom RSpec matcher to test whether the user implemented e.g. a summing up of a `Fixnum` and a `Rational` (actual values don't matter, only their types):
+
+```ruby
+sum = 12 + Rational(15, 3)
+```
+
+ Here is the spec for it:
+
+```ruby
+require 'rspec'
+require 'rspec/expectations'
+require 'code_breaker'
+
+RSpec::Matchers.define :run_number_operation do |expected|
+  match do |actual|
+    CodeBreaker.parse(actual).include?(expected)
+  end
+
+  failure_message do |actual|
+    # ... return a custom failure message here
+  end
+end
+
+describe 'Your code' do
+  it 'defines a variable with name "sum"' do
+    expect(local_variables.include?(:sum)).to be true
+  end
+
+  if local_variables.include?(variable_name)
+    it 'calculates the sum of a Fixnum and a Rational' do
+      code_lines = %Q{ [['solution::code']] }
+      # see the code_breaker Wiki for how things are parsed
+      operation = { lvasgn: [:sum, [Rational, :+, Rational]] }
+      expect(code_lines).to run_number_operation(operation)
+    end
+  end
+end
+```
 
 ## Provide your course on Github
 
