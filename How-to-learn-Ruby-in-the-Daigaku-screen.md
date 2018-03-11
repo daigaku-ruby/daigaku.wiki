@@ -29,14 +29,14 @@ Courses, chapters, and units are displayed as menu points which you can enter. I
 
 ## Screenshots
 
-![Daigaku splash screen](http://res.cloudinary.com/daigaku-ruby/image/upload/c_scale,h_350/v1427555808/daigaku-splash_bw06u3.png)
+![Daigaku splash screen](https://res.cloudinary.com/paulgoetze/image/upload/c_scale,h_350/v1520762020/daigaku/daigaku-splash_bw06u3.png)
 
 ### Courses, Chapters, Units menu
-![Daigaku courses menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040902/daigaku-courses-menu-200_vgoghd.png)
+![Daigaku courses menu](https://res.cloudinary.com/paulgoetze/image/upload/v1520762083/daigaku/daigaku-courses-menu-200_vgoghd.png)
 
-![Daigaku chapters menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040904/daigaku-chapters-menu-200_ome6j0.png)
+![Daigaku chapters menu](https://res.cloudinary.com/paulgoetze/image/upload/v1520762075/daigaku/daigaku-chapters-menu-200_ome6j0.png)
 
-![Daigaku units menu](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427041020/daigaku-units-menu-200_cfpvv6.png)
+![Daigaku units menu](https://res.cloudinary.com/paulgoetze/image/upload/v1520762061/daigaku/daigaku-units-menu-200_cfpvv6.png)
 
 ### Daigaku task view
-![Daigaku task view](http://res.cloudinary.com/daigaku-ruby/image/upload/v1427040250/daigaku-task-view_zbvsia.png)
+![Daigaku task view](https://res.cloudinary.com/paulgoetze/image/upload/v1520761936/daigaku/daigaku-taskview_erwzrh.png)
