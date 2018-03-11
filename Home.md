@@ -1,4 +1,4 @@
-# ![Daigaku](http://res.cloudinary.com/daigaku-ruby/image/upload/c_scale,h_100/v1426946323/rect5481_si3rjr.png)
+# ![Daigaku](https://res.cloudinary.com/paulgoetze/image/upload/c_scale,h_100/v1520762114/daigaku/rect5481_si3rjr.png)
 
 Daigaku (大学) is the Japanese word for university.
 
